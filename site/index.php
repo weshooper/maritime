@@ -31,12 +31,6 @@ require '../includes/nav.php';
 	<li><a href="/coastal_contrasts_lowestoft.html">Coastal Contrasts around Lowestoft</a></li>
 </ul>
 
-<p>Two books are now out of print, but occasionally used copies are available:</p>
-<p style="text-align: center;">
-	<a href="/images/home/down_the_harbour_large.jpg" rel="lightbox" title="Down The Harbour 1955-1995"><img src="/images/home/down_the_harbour.jpg" width="160" height="120" alt="Down The Harbour 1955-1995"></a>
-	<a href="/images/drifting_trawling_shipping/cover_large.jpg" rel="lightbox" title="Drifting, Trawling &amp; Shipping"><img src="/images/drifting_trawling_shipping/cover.jpg" width="160" height="120" alt="Drifting, Trawling &amp; Shipping" /></a>
-</p>
-
 <p>A small number of the following books are available, please telephone for details.</p>
 <p style="text-align: center;">
 	<a href="/images/home/a_century_of_fishing_large.jpg" rel="lightbox" title="A Century of Fishing"><img style="vertical-align: top;" src="/images/home/a_century_of_fishing.jpg" width="160" height="117" alt="A Century of Fishing"></a>
