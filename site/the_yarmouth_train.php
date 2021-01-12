@@ -19,7 +19,7 @@ require '../includes/nav.php';
 <table>
 <tr><th>ISBN</th><td>9780954732325</td></tr>
 <tr><th>Pages</th><td>120 (116 + 4 cover)</td></tr>
-<tr><th>Price</th><td>&pound;10.95</td></tr>
+<tr><th>Price</th><td>&pound;12.95</td></tr>
 <tr><th>Photos</th><td>216 (30 colour, 186 mono)</td></tr>
 <tr><th>Dimensions</th><td>8.25&quot; x 10&quot; (210mm x 265mm)</td></tr>
 <tr><th>Pages</th><td>150 gram silk paper</td></tr>

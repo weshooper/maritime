@@ -17,7 +17,7 @@ require '../includes/nav.php';
 <table>
 <tr><th>ISBN</th><td>9780954732301</td></tr>
 <tr><th>Pages</th><td>140 (136+4 cover)</td></tr>
-<tr><th>Price</th><td>&pound;11.99</td></tr>
+<tr><th>Price</th><td>Out of print at present</td></tr>
 <tr><th>Photos</th><td>222 mono, 31 colour</td></tr>
 <tr><th>Dimensions</th><td>8.25&quot; x 10&quot; (210mm x 255mm)</td></tr>
 <tr><th>Series Number</th><td>Book 11</td></tr>

@@ -17,7 +17,7 @@ require '../includes/nav.php';
 <table>
 <tr><th>ISBN</th><td>9780953248599</td></tr>
 <tr><th>Pages</th><td>108</td></tr>
-<tr><th>Price</th><td>Out of print and book to be reprinted</td></tr>
+<tr><th>Price</th><td>&pound;14.95</td></tr>
 <tr><th>Photos</th><td>33 colour, 98 mono</td></tr>
 <tr><th>Dimensions</th><td>8.25&quot; x 10&quot; (210mm x 255mm)</td></tr>
 </table>
