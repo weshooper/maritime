@@ -29,6 +29,7 @@ require '../includes/nav.php';
 	<li><a href="/changing_lowestoft.html">Changing Lowestoft</a></li>
 	<li><a href="/lowestoft_fishing_vessels.html">Lowestoft Fishing Vessels Remembered 1939 - 1991</a></li>
 	<li><a href="/coastal_contrasts_lowestoft.html">Coastal Contrasts around Lowestoft</a></li>
+    <li><a href="/brooke_of_lowestoft.html">Brooke of Lowestoft - The First Eighty Years</a></li>
 </ul>
 
 <p>A small number of the following books are available, please telephone for details.</p>

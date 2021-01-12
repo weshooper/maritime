@@ -8,11 +8,15 @@ $pages = array(
 		'title'	=> 'A celebration of bygone scenes, achievements and features',
 		'link'	=> 'A Smile From Old Lowestoft'
 	),
-	'/eastern_coach_works.html' => array(
+    '/brooke_of_lowestoft.html' => array(
+        'title'	=> 'The First Eighty Years',
+        'link'	=> 'Brooke of Lowestoft'
+    ),
+    '/eastern_coach_works.html' => array(
 		'title'	=> 'The East Anglian bus and coach builder',
 		'link'	=> 'Coachwork by Eastern Coachworks'
 	),
-	'/coastal_contrasts_lowestoft.html' => array(
+    '/coastal_contrasts_lowestoft.html' => array(
 		'title'	=> 'Bygone Scenes along the Coast: Corton – Lowestoft – Pakefield – Kessingland',
 		'link'	=> 'Coastal Contrasts around Lowestoft'
 	),
