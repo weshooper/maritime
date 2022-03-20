@@ -18,7 +18,7 @@ require '../includes/nav.php';
 <table>
 <tr><th>ISBN</th><td>9780954732363</td></tr>
 <tr><th>Pages</th><td>120</td></tr>
-<tr><th>Price</th><td>&pound;9.95</td></tr>
+<tr><th>Price</th><td>&pound;12.95</td></tr>
 <tr><th>Photos</th><td>140 colour, 60 black and white</td></tr>
 <tr><th>Cover</th><td>Hardback</td></tr>
 <tr><th>Dimensions</th><td>8.5&quot; x 10.25&quot; (215mm x 258mm)</td></tr>

@@ -7,21 +7,21 @@ require '../includes/nav.php';
 ?>
 
 <div id="content">
-<h2>Ordering &amp; Contact Details</h2>
-<p>All books mentioned on this web site are available from <strong>Coastal Publications</strong>.</p>
-<p>To order, please send a UK sterling cheque to the address below, made payable to &quot;<strong>Coastal Publications</strong>&quot; Please remember to include the appropriate Post &amp; Packaging Charges, as listed below, and allow fourteen days for delivery.</p>
-<table>
-<tr><th>Orders up to the value of &pound;10</th><td>&pound;1.25</td></tr>
-<tr><th>Orders up to the value of &pound;18</th><td>&pound;2.50</td></tr>
-<tr><th>All orders over &pound;18</th><td>Free</td></tr>
-</table>
-<p><strong>Coastal Publications</strong>,<br />71 Beeching Drive,<br />Lowestoft,<br />Suffolk,<br />NR32 4TB<br />UK</p>
-<p>Alternatively, Coastal Publications can also be reached via:-</p>
-<table>
-<tr><th>Telephone</th><td>01502 563920</td></tr>
-<tr><th>E-mail</th><td><a href="mailto:Books@MaritimeLowestoft.co.uk">Books@MaritimeLowestoft.co.uk</a></td></tr>
-</table>
-<p><a href="/dockside_delights.html">Dockside Delights</a>, <a href="/greetings_from_lowestoft.html">Greetings From Lowestoft</a>, <a href="/the_lowestoft_train.html">The Lowestoft Train</a>, <a href="/lowestoft_antiquity.html">Lowestoft Antiquity</a>, <a href="/rails_to_the_coast.html">Rails To The Coast</a>, <a href="/a_different_lowestoft.html">A Different Lowestoft</a>, <a href="/boston_putford.html">The Boston Putford Story</a>, <a href="/lowestoft_corporation_transport.html">Lowestoft Corporation Transport</a>, <a href="/the_yarmouth_train.html">The Yarmouth Train</a>, <a href="/smile_from_lowestoft.html">A Smile From Old Lowestoft</a>, <a href="/herrings_drifters_prunier_trophy.html">Herrings, Drifters and the Prunier Trophy</a>, <a href="/eastern_coach_works.html">Coachwork by Eastern Coachworks</a>, <a href="/cooperative_pride_capability.html">Co-operative Pride and Capability</a>, <a href="/railways_of_suffolk.html">Railways Of Suffolk</a>, <a href="/changing_lowestoft.html">Changing Lowestoft</a>, <a href="/lowestoft_fishing_vessels.html">Lowestoft Fishing Vessels Remembered 1939 - 1991</a>, <a href="/coastal_contrasts_lowestoft.html">Coastal Contrasts around Lowestoft</a> and <a href="/brooke_of_lowestoft.html">Brooke of Lowestoft - The First Eighty Years</a> are also available from any good bookshop.</p>
+    <h2>Ordering &amp; Contact Details</h2>
+    <p>All books mentioned on this web site are available from <strong>Coastal Publications</strong>.</p>
+    <p>To order, please send a UK sterling cheque to the address below, made payable to &quot;<strong>Malcolm White</strong>&quot; Please remember to include the appropriate Post &amp; Packaging Charges, as listed below, and allow fourteen days for delivery. Books can also be ordered on-line with payment using Bacs, the electronic bank transfer system. Please email us for our bank account Sort Code and Account Number.</p>
+    <table>
+    <tr><th>Orders up to the value of &pound;10</th><td>&pound;1.25</td></tr>
+    <tr><th>Orders up to the value of &pound;18</th><td>&pound;2.50</td></tr>
+    <tr><th>All orders over &pound;18</th><td>Free</td></tr>
+    </table>
+
+    <p>Postal address for enquiries and orders:<br /><br /><strong>Coastal Publications</strong>,<br />71 Beeching Drive,<br />Lowestoft,<br />NR32 4TB</p>
+    <p>Alternatively, Coastal Publications can also be reached via:-</p>
+    <table>
+    <tr><th>Telephone</th><td>01502 563920</td></tr>
+    <tr><th>E-mail</th><td><a href="mailto:Books@MaritimeLowestoft.co.uk">Books@MaritimeLowestoft.co.uk</a></td></tr>
+    </table>
 </div>
 
 <div id="photos">

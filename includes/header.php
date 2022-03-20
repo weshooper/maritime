@@ -31,5 +31,5 @@ function utf8($string = '') {
 	
 <div id="title">
 	<a href="/"><h1><span>Malcolm R. White</span></h1></a>
-	<h5>Author and publisher of Coastal and Maritime books</h5>
+	<h5>Author and publisher of Transport, Maritime, and local History Books</h5>
 </div>
