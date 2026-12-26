@@ -3,8 +3,8 @@ $currentPage = '/ordering_and_contact_details.html';
 $pageTitle = 'Ordering & Contact Details';
 $metaDescription = 'All books mentioned on this web site are available from Coastal Publications.';
 $metaKeywords = 'Lowestoft Heritage, lowestoft railways, train, midland, eastern, Sedulous, Coastal Publications, Lowestoft, Yarmouth, Maritime, Coastal, Fishing, Port, Shipbuilding, Drifter, Trawler, East Anglia, Nautical, Harbour, Heritage, Century, Colne, Shipping, Sail, Steam, Diesel';
-require '../includes/header.php';
-require '../includes/nav.php';
+require 'includes/header.php';
+require 'includes/nav.php';
 ?>
 
 <div id="content">
@@ -32,4 +32,4 @@ require '../includes/nav.php';
 </div>
 
 <?php
-require '../includes/footer.php';
+require 'includes/footer.php';

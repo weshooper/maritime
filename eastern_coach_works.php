@@ -3,8 +3,8 @@ $currentPage = '/eastern_coach_works.html';
 $pageTitle = 'Coachwork by Eastern Coach Works, by Malcolm R. White';
 $metaDescription = 'A portrait of Small & Co. (Lowestoft) Ltd.';
 $metaKeywords = 'Steam Drifters, Motor Drifters, Steam Trawlers, Motor Trawlers, Aberdeen, Antwerp, Bombay, Dover, Esbjerg, Fleetwood, Great Yarmouth, Grimsby, Hull, Lerwick, Milford Haven, Newlyn, North Shields, Padstow, Rotterdam, Scarborough, Ullapool, Ymuiden, small and co, captain, thomas, Lowestoft, Yarmouth, Maritime, Coastal, Fishing, Port, Shipbuilding, Drifter, Trawler, East Anglia, Nautical, Harbour, Heritage, Century, Colne, Shipping, Sail, Steam, Diesel';
-require '../includes/header.php';
-require '../includes/nav.php';
+require 'includes/header.php';
+require 'includes/nav.php';
 ?>
 
 <div id="content">
@@ -36,4 +36,4 @@ require '../includes/nav.php';
 </div>
 
 <?php
-require '../includes/footer.php';
+require 'includes/footer.php';

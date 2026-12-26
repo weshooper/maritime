@@ -3,8 +3,8 @@ $currentPage = '/dockside_delights.html';
 $pageTitle = 'Dockside Delights, by Malcolm R. White';
 $metaDescription = 'Dock, Harbour and Seaside Scenes by the Celebrated Lowestoft Photographer Ernest Graystone';
 $metaKeywords = '';
-require '../includes/header.php';
-require '../includes/nav.php';
+require 'includes/header.php';
+require 'includes/nav.php';
 ?>
 
 <div id="content">
@@ -40,4 +40,4 @@ require '../includes/nav.php';
 </div>
 
 <?php
-require '../includes/footer.php';
+require 'includes/footer.php';

@@ -1,8 +1,0 @@
-RewriteEngine On
-
-RewriteCond %{HTTP_HOST} ^coastalpublications\.co\.uk$ [OR]
-RewriteCond %{HTTP_HOST} ^www\.coastalpublications\.co\.uk$
-RewriteRule ^/?$ "http\:\/\/www\.maritimelowestoft\.co\.uk" [R=301,L]
- 
-RewriteBase /
-RewriteRule ^(.*)\.html$ $1.php [L]

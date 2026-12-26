@@ -28,10 +28,12 @@ jobs:
       - name: Build static site
         run: |
           mkdir -p dist
-          cp -r site/c site/j site/images dist/
-          cp site/robots.txt site/favicon.ico dist/
-          for f in site/*.php; do
-            name=$(basename "$f" .php)
+          cp -r c j images dist/
+          cp robots.txt favicon.ico dist/ 2>/dev/null || true
+          for f in *.php; do
+            # Skip if no PHP files or if it's not a page
+            [ -f "$f" ] || continue
+            name="${f%.php}"
             php "$f" > "dist/${name}.html"
           done
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0

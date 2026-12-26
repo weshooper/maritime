@@ -3,8 +3,8 @@ $currentPage = '/brooke_of_lowestoft.html';
 $pageTitle = 'Brooke of Lowestoft - The First Eighty Years, by Malcolm R. White';
 $metaDescription = 'Covers the period from 1874 until 1954 and highlights the achievements of John Walter Brooke OBE';
 $metaKeywords = 'brooke of lowestoft, John Walter Brooke OBE, brooke marine';
-require '../includes/header.php';
-require '../includes/nav.php';
+require 'includes/header.php';
+require 'includes/nav.php';
 ?>
 
 <div id="content">
@@ -56,4 +56,4 @@ require '../includes/nav.php';
 </div>
 
 <?php
-require '../includes/footer.php';
+require 'includes/footer.php';

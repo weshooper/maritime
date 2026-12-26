@@ -2,8 +2,8 @@
 $pageTitle			= 'Railways Of Suffolk, by Malcolm R. White';
 $metaDescription	= 'The county\'s rail network. Railways of Suffolk gives details of over 90 past and present Suffolk railway stations.';
 $metaKeywords		= 'railways, suffolk, lowestoft, county, rail network, historical, train, eastern, stations, ipswich, felixstowe, southwold, suffolk light railway, beccles';
-require '../includes/header.php';
-require '../includes/nav.php';
+require 'includes/header.php';
+require 'includes/nav.php';
 ?>
 
 <div id="content">
@@ -36,5 +36,5 @@ require '../includes/nav.php';
 </div>
 
 <?php
-require '../includes/footer.php';
+require 'includes/footer.php';
 ?>

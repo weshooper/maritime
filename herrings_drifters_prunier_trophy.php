@@ -3,8 +3,8 @@ $currentPage = '/herrings_drifters_prunier_trophy.html';
 $pageTitle = 'Herrings, Drifters and the Prunier Trophy, by Malcolm R. White';
 $metaDescription = 'A picture book of old postcards and photographs.';
 $metaKeywords = 'old, bygone, postcard, beach, Lowestoft, Yarmouth, Maritime, Coastal, Fishing, Port, Shipbuilding, Trawler, East Anglia, Nautical, Harbour, Heritage, Century, Shipping, Sail, Steam, Diesel';
-require '../includes/header.php';
-require '../includes/nav.php';
+require 'includes/header.php';
+require 'includes/nav.php';
 ?>
 
 <div id="content">
@@ -35,4 +35,4 @@ require '../includes/nav.php';
 </div>
 
 <?php
-require '../includes/footer.php';
+require 'includes/footer.php';

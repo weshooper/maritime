@@ -3,8 +3,8 @@ $currentPage = '/changing_lowestoft.html';
 $pageTitle = 'Changing Lowestoft, by Malcolm R. White';
 $metaDescription = 'Memories and bygones.';
 $metaKeywords = '';
-require '../includes/header.php';
-require '../includes/nav.php';
+require 'includes/header.php';
+require 'includes/nav.php';
 ?>
 
 <div id="content">
@@ -48,4 +48,4 @@ require '../includes/nav.php';
 </div>
 
 <?php
-require '../includes/footer.php';
+require 'includes/footer.php';

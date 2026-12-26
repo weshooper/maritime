@@ -3,8 +3,8 @@ $currentPage = '/about_author.html';
 $pageTitle = 'About The Author';
 $metaDescription = 'Malcolm White was born in Lowestoft at a former farm cottage in Kirkley Street.';
 $metaKeywords = 'coastal, lowestoft, east coast, Lowestoft Railway, East Anglian Maritime History, Consolidated Fisheries, St. Martin, Lowestoft, Yarmouth, Maritime, Coastal, Fishing, Port, Shipbuilding, Drifter, Trawler, East Anglia, Nautical, Lowestoft Station, Harbour, Heritage, Century, Colne, Shipping, Sail, Steam, Diesel';
-require '../includes/header.php';
-require '../includes/nav.php';
+require 'includes/header.php';
+require 'includes/nav.php';
 ?>
 
 <div id="content">
@@ -15,4 +15,4 @@ require '../includes/nav.php';
 </div>
 
 <?php
-require '../includes/footer.php';
+require 'includes/footer.php';

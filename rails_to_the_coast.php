@@ -2,8 +2,8 @@
 $pageTitle			= 'Rails To The Coast, by Malcolm R. White';
 $metaDescription	= 'Bygone Town Scenes.';
 $metaKeywords		= 'east anglian seaside stations, train sheds, rail links, train station, coastal, lowestoft, beach';
-require '../includes/header.php';
-require '../includes/nav.php';
+require 'includes/header.php';
+require 'includes/nav.php';
 ?>
 
 <div id="content">
@@ -34,5 +34,5 @@ require '../includes/nav.php';
 </div>
 
 <?php
-require '../includes/footer.php';
+require 'includes/footer.php';
 ?>
