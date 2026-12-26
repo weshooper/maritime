@@ -1,9 +1,10 @@
 <?php
-$currentPage = '/boston_putford.html';
 $pageTitle = 'The Boston Putford Story - Part One, by Malcolm R. White';
 $metaDescription = 'Fishing and Offshore Support from Great Yarmouth and Lowestoft.';
 $metaKeywords = 'boston deep sea fisheries, safety standby vessel, putford enterprises, offshore supply ship, warbler shipping, lowestoft, buses, heritage, bus, heritage lowestoft, lowestoft buses, sparrows nest, antiquity, clapham road, pakefield, lothing, railway';
 require 'includes/header.php';
+
+$currentPage = '/boston_putford.html';
 require 'includes/nav.php';
 ?>
 

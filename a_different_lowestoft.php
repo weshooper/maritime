@@ -1,9 +1,10 @@
 <?php
-$currentPage = '/a_different_lowestoft.html';
 $pageTitle = 'A Different Lowestoft, by Malcolm R. White';
 $metaDescription = 'Bygone Town Scenes.';
 $metaKeywords = 'lowestoft regeneration, shipbuilding, fishing, development, decline, pictorial';
 require 'includes/header.php';
+
+$currentPage = '/a_different_lowestoft.html';
 require 'includes/nav.php';
 ?>
 

@@ -1,9 +1,10 @@
 <?php
-$currentPage = '/';
 $pageTitle = 'Malcolm R. White, Author and publisher of Coastal and Maritime books';
 $metaDescription = 'This site highlights the series of coastal and maritime books written and published by Malcolm White. This series concentrates on the local and maritime aspects of the Lowestoft / Great Yarmouth area with an emphasis on fishing, the vessels and the supporting industries. Also to be found on this web site are details of a number of specialised maritime books.';
 $metaKeywords = 'coastal, lowestoft, east coast, Lowestoft Railway, East Anglian Maritime History, Consolidated Fisheries, St. Martin, Lowestoft, Yarmouth, Maritime, Coastal, Fishing, Port, Shipbuilding, Drifter, Trawler, East Anglia, Nautical, Lowestoft Station, Harbour, Heritage, Century, Colne, Shipping, Sail, Steam, Diesel';
 require 'includes/header.php';
+
+$currentPage = '/';
 require 'includes/nav.php';
 ?>
 

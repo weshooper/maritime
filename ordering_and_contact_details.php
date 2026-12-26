@@ -1,9 +1,10 @@
 <?php
-$currentPage = '/ordering_and_contact_details.html';
 $pageTitle = 'Ordering & Contact Details';
 $metaDescription = 'All books mentioned on this web site are available from Coastal Publications.';
 $metaKeywords = 'Lowestoft Heritage, lowestoft railways, train, midland, eastern, Sedulous, Coastal Publications, Lowestoft, Yarmouth, Maritime, Coastal, Fishing, Port, Shipbuilding, Drifter, Trawler, East Anglia, Nautical, Harbour, Heritage, Century, Colne, Shipping, Sail, Steam, Diesel';
 require 'includes/header.php';
+
+$currentPage = '/ordering_and_contact_details.html';
 require 'includes/nav.php';
 ?>
 

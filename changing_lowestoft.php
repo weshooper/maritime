@@ -1,9 +1,10 @@
 <?php
-$currentPage = '/changing_lowestoft.html';
 $pageTitle = 'Changing Lowestoft, by Malcolm R. White';
 $metaDescription = 'Memories and bygones.';
 $metaKeywords = '';
 require 'includes/header.php';
+
+$currentPage = '/changing_lowestoft.html';
 require 'includes/nav.php';
 ?>
 
