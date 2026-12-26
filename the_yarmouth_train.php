@@ -3,6 +3,8 @@ $pageTitle			= 'The Yarmouth Train, by Malcolm R. White';
 $metaDescription	= 'The railway at Lowestoft and scenes on the lines to Norwich, Ipswich and Great Yarmouth.';
 $metaKeywords		= 'Lowestoft Heritage, lowestoft railways, east anlgian railways, lowestoft trains, Great Eastern Railway, London and North Eastern Railway, Lowestoft Station, Mandland and Great Northern Joint Railway, Lowestoft, Yarmouth, Maritime, Coastal, Fishing, Port, Shipbuilding, Trawler, East Anglia, Nautical, Harbour, Heritage, Century, Shipping, Sail, Steam, Diesel';
 require 'includes/header.php';
+
+$currentPage = '/the_yarmouth_train.html';
 require 'includes/nav.php';
 ?>
 

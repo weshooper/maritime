@@ -3,6 +3,8 @@ $pageTitle			= 'A Smile From Old Lowestoft, by Malcolm R. White';
 $metaDescription	= 'A picture book of old postcards and photographs.';
 $metaKeywords		= 'old, bygone, postcard, beach, Lowestoft, Yarmouth, Maritime, Coastal, Fishing, Port, Shipbuilding, Trawler, East Anglia, Nautical, Harbour, Heritage, Century, Shipping, Sail, Steam, Diesel';
 require 'includes/header.php';
+
+$currentPage = '/smile_from_lowestoft.html';
 require 'includes/nav.php';
 ?>
 
