@@ -1,6 +1,7 @@
-<?php
-?><!DOCTYPE html>
+<!DOCTYPE html>
+
 <html lang="en">
+
 <head>
   <title><?= htmlspecialchars($pageTitle) ?></title>
   <meta charset="utf-8">
@@ -16,6 +17,7 @@
   <script src="/j/jquery.lightbox-0.5.min.js"></script>
   <script src="/j/script.js"></script>
 </head>
+
 <body>
   <div id="title">
     <a href="/"><h1><span>Malcolm R. White</span></h1></a>
