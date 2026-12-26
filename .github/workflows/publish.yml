@@ -26,7 +26,6 @@ jobs:
         run: |
           mkdir -p dist
           cp -r c j images dist/
-          cp robots.txt favicon.ico dist/ 2>/dev/null || true
           for f in *.php; do
             name="${f%.php}"
             php "$f" > "dist/${name}.html"
