@@ -1,4 +1,7 @@
 <?php
+$script = basename($_SERVER['SCRIPT_NAME'] ?? '', '.php');
+$currentPage = ($script === 'index' || $script === '') ? '/' : "/{$script}.html";
+
 $pages = [
     '/a_different_lowestoft.html' => [
         'title' => 'Some Missing Features of a Grand Old Town',

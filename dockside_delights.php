@@ -3,8 +3,6 @@ $pageTitle = 'Dockside Delights, by Malcolm R. White';
 $metaDescription = 'Dock, Harbour and Seaside Scenes by the Celebrated Lowestoft Photographer Ernest Graystone';
 $metaKeywords = '';
 require 'includes/header.php';
-
-$currentPage = '/dockside_delights.html';
 require 'includes/nav.php';
 ?>
 
