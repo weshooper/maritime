@@ -3,7 +3,6 @@ $pageTitle = 'Lowestoft Corporation Transport, by Malcolm R. White';
 $metaDescription = 'Bygone Town Scenes.';
 $metaKeywords = 'lowestoft tramways, lowestoft corporation buses, lowestoft buses, eastern coach works, lowestoft transport, lowestoft bus services, waveney district council, bus services';
 require 'includes/header.php';
-require 'includes/nav.php';
 ?>
 
 <div id="content">

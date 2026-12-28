@@ -3,7 +3,6 @@ $pageTitle = 'Lowestoft Antiquity, by Malcolm R. White';
 $metaDescription = 'A Picture Book of Once Familiar Scenes.';
 $metaKeywords = 'lowestoft, buses, heritage, bus, heritage lowestoft, lowestoft buses, sparrows nest, antiquity, clapham road, pakefield, lothing, railway';
 require 'includes/header.php';
-require 'includes/nav.php';
 ?>
 
 <div id="content">

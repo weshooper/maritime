@@ -3,7 +3,6 @@ $pageTitle = 'Changing Lowestoft, by Malcolm R. White';
 $metaDescription = 'Memories and bygones.';
 $metaKeywords = '';
 require 'includes/header.php';
-require 'includes/nav.php';
 ?>
 
 <div id="content">

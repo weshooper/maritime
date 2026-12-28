@@ -3,7 +3,6 @@ $pageTitle			= 'Lowestoft Fishing Vessels Remembered, by Malcolm R. White';
 $metaDescription	= 'Wrecked, Sunk and Missing Vessels of the Lowestoft Fleet.';
 $metaKeywords		= 'lowestoft, fishing vessels, wrecks, sunk ships, ship wrecks, historical, fishing industry, east coast, pictorial';
 require 'includes/header.php';
-require 'includes/nav.php';
 ?>
 
 <div id="content">

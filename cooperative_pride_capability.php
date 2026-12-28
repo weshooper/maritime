@@ -3,7 +3,6 @@ $pageTitle = 'Co-operative Pride and Capability, by Malcolm R. White';
 $metaDescription = 'Co-operative Wholesale Society - Canning and Preserved Food Factories - Lowestoft';
 $metaKeywords = 'co-operative, pride, lowestoft, factory, co-operative wholesale society, cws, waveney and lowestoft canning';
 require 'includes/header.php';
-require 'includes/nav.php';
 ?>
 
 <div id="content">

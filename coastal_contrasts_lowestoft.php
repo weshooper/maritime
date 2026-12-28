@@ -3,7 +3,6 @@ $pageTitle = 'Coastal Contrasts around Lowestoft, by Malcolm R. White';
 $metaDescription = 'Bygone Scenes along the Coast; Corton – Lowestoft – Pakefield – Kessingland.';
 $metaKeywords = 'lowestoft, corton, pakefield, kessingland, bygone scenes, historical, coastal, east coast, pictorial';
 require 'includes/header.php';
-require 'includes/nav.php';
 ?>
 
 <div id="content">

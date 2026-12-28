@@ -3,7 +3,6 @@ $pageTitle			= 'Rails To The Coast, by Malcolm R. White';
 $metaDescription	= 'Bygone Town Scenes.';
 $metaKeywords		= 'east anglian seaside stations, train sheds, rail links, train station, coastal, lowestoft, beach';
 require 'includes/header.php';
-require 'includes/nav.php';
 ?>
 
 <div id="content">
