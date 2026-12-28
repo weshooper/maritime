@@ -47,7 +47,7 @@ div#photos img {	box-shadow: 0 0 10px gray; border: none; }
 
 dialog#lightbox {
   border: none;
-  padding: 0;
+  padding: 1rem;
   background: #fff;
   max-width: 90vw;
   max-height: 90vh;
@@ -63,23 +63,32 @@ dialog#lightbox img {
 }
 dialog#lightbox p {
   margin: 0;
-  padding: .6rem 1rem;
-  text-align: center;
+  padding: .6rem 0 0;
+  text-align: left;
   color: #333;
   font-size: .9rem;
+  flex: 1;
 }
 dialog#lightbox button {
-  position: absolute;
-  bottom: .4rem;
-  left: .4rem;
-  background: rgba(0,0,0,.55);
-  color: #fff;
+  background: none;
   border: none;
-  border-radius: 50%;
-  width: 2rem;
-  height: 2rem;
-  font-size: 1.2rem;
-  line-height: 1;
+  color: #666;
+  font-size: .75rem;
+  letter-spacing: .05em;
   cursor: pointer;
-  z-index: 1;
+  padding: .6rem 0 0 1rem;
+  align-self: center;
+}
+dialog#lightbox {
+  display: flex;
+  flex-direction: column;
+}
+dialog#lightbox img {
+  align-self: center;
+}
+.lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1rem;
 }

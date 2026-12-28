@@ -3,9 +3,11 @@
   </div>
 
 <dialog id="lightbox">
-  <button type="button" aria-label="Close">&times;</button>
   <img alt="">
-  <p></p>
+  <div class="lightbox-bar">
+    <p></p>
+    <button type="button">CLOSE &times;</button>
+  </div>
 </dialog>
 
   <script src="/j/script.js"></script>
