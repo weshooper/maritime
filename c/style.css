@@ -51,7 +51,7 @@ dialog {
   background: #fff;
   max-width: 90vw;
   max-height: 90vh;
-  position: relative;
+  margin: auto;
 }
 dialog::backdrop {
   background: rgba(0,0,0,.75);
