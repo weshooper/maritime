@@ -5,7 +5,7 @@ document.querySelectorAll('#menu a').forEach(a => {
   }
 });
 
-const dialog = document.getElementById('lightbox');
+const dialog = document.querySelector('dialog');
 const img = dialog.querySelector('img');
 const caption = dialog.querySelector('p');
 const closeBtn = dialog.querySelector('button');

@@ -45,7 +45,7 @@ div#photos img {	box-shadow: 0 0 10px gray; border: none; }
 #footer a {	color: #fff; display: block; height: 40px; font-size: small; }
 
 
-dialog#lightbox {
+dialog {
   border: none;
   padding: 1rem;
   background: #fff;
@@ -53,15 +53,15 @@ dialog#lightbox {
   max-height: 90vh;
   position: relative;
 }
-dialog#lightbox::backdrop {
+dialog::backdrop {
   background: rgba(0,0,0,.75);
 }
-dialog#lightbox img {
+dialog img {
   display: block;
   max-width: 90vw;
   max-height: 75vh;
 }
-dialog#lightbox p {
+dialog p {
   margin: 0;
   padding: .6rem 0 0;
   text-align: left;
@@ -69,7 +69,7 @@ dialog#lightbox p {
   font-size: .9rem;
   flex: 1;
 }
-dialog#lightbox button {
+dialog button {
   background: none;
   border: none;
   outline: none;
@@ -80,17 +80,17 @@ dialog#lightbox button {
   padding: .6rem 0 0 1rem;
   align-self: center;
 }
-dialog#lightbox button:focus {
+dialog button:focus {
   outline: none;
 }
-dialog#lightbox[open] {
+dialog[open] {
   display: flex;
   flex-direction: column;
 }
-dialog#lightbox img {
+dialog img {
   align-self: center;
 }
-.lightbox-bar {
+dialog div {
   display: flex;
   align-items: center;
   justify-content: space-between;

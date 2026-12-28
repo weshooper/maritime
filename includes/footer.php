@@ -2,9 +2,9 @@
     <p>All photographs used on this web site are copyright &copy; www.MaritimeLowestoft.co.uk</p>
   </div>
 
-<dialog id="lightbox">
+<dialog>
   <img alt="">
-  <div class="lightbox-bar">
+  <div>
     <p></p>
     <button type="button">CLOSE &times;</button>
   </div>
