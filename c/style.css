@@ -83,7 +83,7 @@ dialog#lightbox button {
 dialog#lightbox button:focus {
   outline: none;
 }
-dialog#lightbox {
+dialog#lightbox[open] {
   display: flex;
   flex-direction: column;
 }
