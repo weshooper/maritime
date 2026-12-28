@@ -14,10 +14,16 @@ document.addEventListener('click', e => {
   const a = e.target.closest('a[rel="lightbox"]');
   if (!a) return;
   e.preventDefault();
-  img.src = a.href;
+  img.removeAttribute('src');
+  caption.textContent = '';
+  const load = () => {
+    img.removeEventListener('load', load);
+    dialog.showModal();
+  };
+  img.addEventListener('load', load);
   img.alt = a.title || '';
   caption.textContent = a.title || '';
-  dialog.showModal();
+  img.src = a.href;
 });
 
 closeBtn.addEventListener('click', () => dialog.close());

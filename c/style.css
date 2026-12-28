@@ -72,12 +72,16 @@ dialog#lightbox p {
 dialog#lightbox button {
   background: none;
   border: none;
+  outline: none;
   color: #666;
   font-size: .75rem;
   letter-spacing: .05em;
   cursor: pointer;
   padding: .6rem 0 0 1rem;
   align-self: center;
+}
+dialog#lightbox button:focus {
+  outline: none;
 }
 dialog#lightbox {
   display: flex;
