@@ -19,6 +19,7 @@
     <h5>Author and publisher of Transport, Maritime, and local History Books</h5>
   </div>
 
+<div class="columns">
 <div id="menu">
   <ul>
     <li><a href="/a_different_lowestoft.html" title="Some Missing Features of a Grand Old Town">A Different Lowestoft</a></li>
