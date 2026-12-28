@@ -11,11 +11,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <link rel="stylesheet" href="/c/style.css">
-  <link rel="stylesheet" href="/c/jquery.lightbox-0.5.css">
-
-  <script src="/j/jquery-1.7.1.min.js"></script>
-  <script src="/j/jquery.lightbox-0.5.min.js"></script>
-  <script src="/j/script.js"></script>
 </head>
 
 <body>

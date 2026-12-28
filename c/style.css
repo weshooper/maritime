@@ -43,3 +43,40 @@ div#photos img {	box-shadow: 0 0 10px gray; border: none; }
 #footer {	border-top: 1px solid #93611A; clear: both; padding: 0 30%; background: #B87920 url(/images/title_bg.jpg) 0 0 repeat-y; }
 #footer p {	color: #fff; text-align: center; margin: 0; padding: 7px 0; font-size: x-small; }
 #footer a {	color: #fff; display: block; height: 40px; font-size: small; }
+
+
+dialog#lightbox {
+  border: none;
+  padding: 0;
+  background: transparent;
+  max-width: 90vw;
+  max-height: 90vh;
+}
+dialog#lightbox::backdrop {
+  background: rgba(0,0,0,.7);
+}
+dialog#lightbox img {
+  display: block;
+  max-width: 90vw;
+  max-height: 80vh;
+  box-shadow: 0 0 20px #000;
+}
+dialog#lightbox p {
+  color: #fff;
+  text-align: center;
+  margin: .5rem 0 0;
+  font-size: .9rem;
+}
+dialog#lightbox button {
+  position: absolute;
+  top: .5rem;
+  right: .5rem;
+  background: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  font-size: 1.4rem;
+  cursor: pointer;
+  line-height: 1;
+}
