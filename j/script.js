@@ -7,8 +7,6 @@ $(document).ready(function() {
 		imageBtnNext:	'/images/lightbox/lightbox-btn-next.gif'
 	});
 
-	$('table tr:odd').addClass('even');
-
 	var $content		= $('div#content'),
 		contentHeight	= $content.height(),
 		menuHeight		= $('div#menu').height(),

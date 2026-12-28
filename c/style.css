@@ -15,7 +15,7 @@ table {		margin: 30px 0; width: 100%; border-collapse: collapse; text-align: lef
 td {		border-bottom: 1px solid #EDDDC7; border-top: 1px solid #EDDDC7; padding: 2px 4px; vertical-align: top; }
 th {		border-bottom: 1px solid #EDDDC7; border-top: 1px solid #EDDDC7; padding: 2px 4px; vertical-align: top; font-weight: bold; color: #D4AF79; }
 tr {		background-color: #fff; }
-tr.even {	background-color: #F8F2E9; }
+tr:nth-child(even) { background-color: #F8F2E9; }
 
 a  {		color: #B87920; }
 a:hover {	color: #93611A; }
