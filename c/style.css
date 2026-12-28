@@ -93,7 +93,7 @@ a:hover { color: var(--gold-dark); }
 
 #title {
   text-align: center;
-  background: var(--gold) url(/images/title_bg.jpg) 0 0 repeat-y;
+  background: var(--gold) url(/images/title_bg.jpg) center / 100% auto no-repeat;
 }
 
 .columns {
