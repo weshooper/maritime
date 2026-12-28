@@ -1,7 +1,4 @@
 <?php
-$script = basename($_SERVER['SCRIPT_NAME'] ?? '', '.php');
-$currentPage = ($script === 'index' || $script === '') ? '/' : "/{$script}.html";
-
 $pages = [
     '/a_different_lowestoft.html' => [
         'title' => 'Some Missing Features of a Grand Old Town',
@@ -92,7 +89,7 @@ $pages = [
 <div id="menu">
   <ul>
     <?php foreach ($pages as $url => $page): ?>
-      <li<?= ($currentPage ?? '') === $url ? ' class="selected"' : '' ?>>
+      <li>
         <a href="<?= $url ?>" title="<?= htmlspecialchars($page['title']) ?>"><?= htmlspecialchars($page['link']) ?></a>
       </li>
     <?php endforeach; ?>
